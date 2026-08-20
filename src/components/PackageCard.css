@@ -1,0 +1,331 @@
+/* =========================
+   PACKAGE CARD
+========================= */
+
+.package-card {
+  background: #ffffff;
+
+  border: 1px solid #e6edf0;
+
+  border-radius: 7px;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 30px rgba(12, 43, 60, 0.05);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 20px 45px rgba(12, 43, 60, 0.12);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.package-image {
+  height: 275px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.package-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform 0.6s ease;
+}
+
+.package-card:hover .package-image img {
+  transform: scale(1.07);
+}
+
+/* =========================
+   REGION
+========================= */
+
+.package-region {
+  position: absolute;
+
+  top: 18px;
+  left: 18px;
+
+  padding: 7px 12px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.95);
+
+  color: #0a3047;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+/* =========================
+   DURATION
+========================= */
+
+.package-duration {
+  position: absolute;
+
+  right: 18px;
+  bottom: 18px;
+
+  padding: 8px 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  background: rgba(7, 35, 50, 0.82);
+
+  color: white;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+
+  font-weight: 600;
+}
+
+.package-duration span {
+  color: #ff914d;
+
+  font-size: 14px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.package-content {
+  padding: 25px;
+}
+
+/* =========================
+   RATING
+========================= */
+
+.package-rating {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 12px;
+}
+
+.package-rating span {
+  color: #f39a36;
+
+  font-size: 12px;
+
+  letter-spacing: 1px;
+}
+
+.package-rating strong {
+  color: #203d4d;
+
+  font-size: 12px;
+}
+
+.package-rating small {
+  color: #89969e;
+
+  font-size: 9px;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.package-content h3 {
+  color: #092e44;
+
+  font-size: 26px;
+
+  line-height: 1.2;
+
+  margin-bottom: 10px;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.package-content > p {
+  color: #6b7982;
+
+  font-size: 13px;
+
+  line-height: 1.75;
+
+  margin-bottom: 22px;
+}
+
+/* =========================
+   BOTTOM
+========================= */
+
+.package-bottom {
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  gap: 15px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #edf1f3;
+}
+
+/* =========================
+   PRICE
+========================= */
+
+.package-price {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.package-price small {
+  color: #8b989f;
+
+  font-size: 9px;
+
+  letter-spacing: 0.5px;
+}
+
+.package-price div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+.package-price strong {
+  color: #092e44;
+
+  font-size: 22px;
+}
+
+.package-price del {
+  color: #9aa4aa;
+
+  font-size: 11px;
+}
+
+.package-price > span {
+  color: #89969e;
+
+  font-size: 9px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.package-btn {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 11px 17px;
+
+  background: #092e44;
+
+  color: white;
+
+  border-radius: 25px;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+.package-btn span {
+  font-size: 16px;
+
+  transition: transform 0.3s ease;
+}
+
+.package-btn:hover {
+  background: #ef7d32;
+
+  transform: translateY(-2px);
+}
+
+.package-btn:hover span {
+  transform: translateX(4px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+  .package-image {
+    height: 260px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+  .package-image {
+    height: 230px;
+  }
+
+  .package-content {
+    padding: 20px;
+  }
+
+  .package-content h3 {
+    font-size: 23px;
+  }
+
+  .package-bottom {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .package-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+}

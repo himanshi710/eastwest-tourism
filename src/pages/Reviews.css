@@ -1,0 +1,704 @@
+/* =========================================================
+   REVIEWS PAGE
+   EASTWEST ESCAPE
+   Premium Dark Travel Design
+========================================================= */
+
+.reviews-page {
+  background: #080909;
+  color: #f5f2eb;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+.reviews-container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+.reviews-label {
+  display: inline-block;
+  color: #c9a96e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.reviews-hero {
+  min-height: 650px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 7, 7, 0.95) 0%,
+      rgba(5, 7, 7, 0.72) 45%,
+      rgba(5, 7, 7, 0.35) 100%
+    ),
+    url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2000&q=90")
+    center/cover no-repeat;
+}
+
+.reviews-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 80% 30%,
+      rgba(201, 169, 110, 0.18),
+      transparent 35%
+    );
+
+  pointer-events: none;
+}
+
+.reviews-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 60%,
+    #080909 100%
+  );
+}
+
+.reviews-hero-content {
+  position: relative;
+  z-index: 2;
+  width: min(1200px, 90%);
+  margin: auto;
+  padding-top: 70px;
+  animation: reviewHeroIn 1s ease forwards;
+}
+
+.reviews-hero-content span {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #d3b477;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.reviews-hero-content span::before {
+  content: "";
+  width: 38px;
+  height: 1px;
+  background: #c9a96e;
+}
+
+.reviews-hero-content h1 {
+  margin: 25px 0 25px;
+
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 7vw, 105px);
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -5px;
+}
+
+.reviews-hero-content h1 strong {
+  color: #c9a96e;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.reviews-hero-content p {
+  max-width: 510px;
+
+  color: #c9c9c4;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.reviews-intro {
+  padding: 120px 0 80px;
+  background: #080909;
+}
+
+.reviews-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: end;
+}
+
+.reviews-intro h2,
+.reviews-section-heading h2 {
+  margin: 0;
+
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 6vw, 78px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -3px;
+}
+
+.reviews-intro h2 strong,
+.reviews-section-heading h2 strong {
+  color: #c9a96e;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.reviews-intro-text {
+  border-left: 1px solid rgba(201, 169, 110, 0.35);
+  padding-left: 40px;
+}
+
+.reviews-intro-text p {
+  margin: 0;
+  color: #999b98;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   RATING
+========================================================= */
+
+.reviews-rating-section {
+  padding: 40px 0 110px;
+  display: flex;
+  justify-content: center;
+}
+
+.reviews-rating-card {
+  width: min(620px, 90%);
+  padding: 55px 40px;
+
+  text-align: center;
+
+  position: relative;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.07),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  border: 1px solid rgba(201, 169, 110, 0.25);
+  border-radius: 2px;
+
+  box-shadow:
+    0 30px 100px rgba(0, 0, 0, 0.5),
+    inset 0 1px rgba(255, 255, 255, 0.06);
+
+  overflow: hidden;
+}
+
+.reviews-rating-card::before {
+  content: "✦";
+  position: absolute;
+  top: 18px;
+  left: 25px;
+  color: #c9a96e;
+  opacity: 0.6;
+}
+
+.reviews-rating-card::after {
+  content: "✦";
+  position: absolute;
+  bottom: 18px;
+  right: 25px;
+  color: #c9a96e;
+  opacity: 0.6;
+}
+
+.reviews-rating-number {
+  font-family: Georgia, serif;
+  font-size: 80px;
+  line-height: 1;
+  color: #f4eee2;
+}
+
+.reviews-rating-stars {
+  margin: 15px 0;
+
+  color: #c9a96e;
+  font-size: 21px;
+  letter-spacing: 8px;
+}
+
+.reviews-rating-card p {
+  margin: 10px 0 6px;
+  color: #ddd8ce;
+  font-size: 15px;
+}
+
+.reviews-rating-card span {
+  color: #737572;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* =========================================================
+   REVIEWS SECTION
+========================================================= */
+
+.reviews-list-section {
+  padding: 100px 0 130px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #080909,
+      #0c0e0d
+    );
+}
+
+.reviews-section-heading {
+  margin-bottom: 70px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* =========================================================
+   REVIEW CARD
+========================================================= */
+
+.review-card {
+  position: relative;
+
+  min-height: 370px;
+  padding: 34px;
+
+  display: flex;
+  flex-direction: column;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.055),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition:
+    transform 0.45s ease,
+    border-color 0.45s ease,
+    background 0.45s ease;
+
+  overflow: hidden;
+}
+
+.review-card::before {
+  content: "";
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  top: -100px;
+  right: -90px;
+
+  border-radius: 50%;
+
+  background: rgba(201, 169, 110, 0.09);
+
+  transition: transform 0.5s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(201, 169, 110, 0.4);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(201, 169, 110, 0.08),
+      rgba(255, 255, 255, 0.02)
+    );
+}
+
+.review-card:hover::before {
+  transform: scale(1.5);
+}
+
+/* =========================================================
+   REVIEW TOP
+========================================================= */
+
+.review-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  margin-bottom: 25px;
+}
+
+.review-quote {
+  font-family: Georgia, serif;
+  font-size: 72px;
+  line-height: 0.5;
+
+  color: #c9a96e;
+  opacity: 0.7;
+}
+
+.review-stars {
+  color: #c9a96e;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+/* =========================================================
+   REVIEW TEXT
+========================================================= */
+
+.review-text {
+  position: relative;
+  z-index: 2;
+
+  flex: 1;
+
+  color: #b7b8b4;
+  font-size: 15px;
+  line-height: 1.85;
+
+  margin: 0 0 30px;
+}
+
+/* =========================================================
+   AUTHOR
+========================================================= */
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.review-avatar {
+  width: 44px;
+  height: 44px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #c9a96e,
+      #80683f
+    );
+
+  color: #080909;
+
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.review-author h3 {
+  margin: 0 0 5px;
+
+  color: #f0ede7;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.review-author span {
+  color: #777a77;
+  font-size: 11px;
+}
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.reviews-cta {
+  min-height: 650px;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      rgba(6, 8, 7, 0.8),
+      rgba(6, 8, 7, 0.88)
+    ),
+    url("https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=2000&q=90")
+    center/cover no-repeat;
+
+  overflow: hidden;
+}
+
+.reviews-cta::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(201, 169, 110, 0.15),
+      transparent 45%
+    );
+}
+
+.reviews-cta-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 750px;
+  padding: 40px;
+}
+
+.reviews-cta-content > span {
+  color: #c9a96e;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.reviews-cta-content h2 {
+  margin: 25px 0;
+
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 7vw, 95px);
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -4px;
+}
+
+.reviews-cta-content h2 strong {
+  color: #c9a96e;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.reviews-cta-content p {
+  max-width: 500px;
+  margin: 0 auto 35px;
+
+  color: #b5b6b2;
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.reviews-cta-content a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px 30px;
+
+  color: #111;
+  background: #c9a96e;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+
+  transition: all 0.35s ease;
+}
+
+.reviews-cta-content a:hover {
+  background: #f0d49a;
+
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 15px 40px rgba(201, 169, 110, 0.2);
+}
+
+/* =========================================================
+   ANIMATION
+========================================================= */
+
+@keyframes reviewHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .reviews-hero {
+    min-height: 580px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviews-intro-grid {
+    gap: 50px;
+  }
+
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .reviews-container {
+    width: 88%;
+  }
+
+  .reviews-hero {
+    min-height: 600px;
+
+    background-position: 65% center;
+  }
+
+  .reviews-hero-content {
+    padding-top: 50px;
+  }
+
+  .reviews-hero-content h1 {
+    font-size: 58px;
+    letter-spacing: -3px;
+  }
+
+  .reviews-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .reviews-intro {
+    padding: 80px 0 50px;
+  }
+
+  .reviews-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .reviews-intro h2,
+  .reviews-section-heading h2 {
+    font-size: 52px;
+  }
+
+  .reviews-intro-text {
+    padding-left: 22px;
+  }
+
+  .reviews-rating-section {
+    padding: 30px 0 80px;
+  }
+
+  .reviews-rating-card {
+    padding: 45px 20px;
+  }
+
+  .reviews-rating-number {
+    font-size: 68px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .review-card {
+    min-height: 330px;
+    padding: 28px;
+  }
+
+  .reviews-list-section {
+    padding: 80px 0;
+  }
+
+  .reviews-section-heading {
+    margin-bottom: 45px;
+  }
+
+  .reviews-cta {
+    min-height: 600px;
+  }
+
+  .reviews-cta-content {
+    padding: 25px;
+  }
+
+  .reviews-cta-content h2 {
+    font-size: 58px;
+    letter-spacing: -3px;
+  }
+
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .reviews-hero-content h1 {
+    font-size: 48px;
+  }
+
+  .reviews-intro h2,
+  .reviews-section-heading h2 {
+    font-size: 45px;
+  }
+
+  .reviews-rating-number {
+    font-size: 60px;
+  }
+
+  .reviews-cta-content h2 {
+    font-size: 48px;
+  }
+
+}

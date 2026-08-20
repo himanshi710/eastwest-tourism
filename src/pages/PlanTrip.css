@@ -1,0 +1,398 @@
+/* =========================
+   PLAN TRIP PAGE
+========================= */
+
+.plan-trip-page {
+  background: #ffffff;
+  color: #092e44;
+  overflow: hidden;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.plan-trip-hero {
+  min-height: 72vh;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  background-image: url(
+    "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=2200&q=90"
+  );
+
+  background-size: cover;
+  background-position: center;
+}
+
+.plan-trip-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 30, 42, 0.92),
+      rgba(7, 30, 42, 0.55),
+      rgba(7, 30, 42, 0.12)
+    );
+}
+
+.plan-trip-content {
+  position: relative;
+  z-index: 2;
+
+  width: 90%;
+  max-width: 1400px;
+
+  margin: auto;
+
+  color: white;
+}
+
+.plan-trip-content > span {
+  color: #ef7d32;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.plan-trip-content h1 {
+  font-size: clamp(55px, 7vw, 92px);
+
+  line-height: 0.94;
+
+  font-weight: 300;
+
+  letter-spacing: -4px;
+
+  margin: 22px 0;
+}
+
+.plan-trip-content h1 strong {
+  color: #ff9d5c;
+
+  font-weight: 700;
+}
+
+.plan-trip-content p {
+  max-width: 550px;
+
+  color: #dce7ea;
+
+  font-size: 14px;
+
+  line-height: 1.9;
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.plan-trip-section {
+  padding: 110px 0;
+
+  background: #f5f8f9;
+}
+
+.plan-trip-container {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: 0.7fr 1.3fr;
+
+  gap: 90px;
+
+  align-items: start;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.plan-trip-heading {
+  position: sticky;
+  top: 120px;
+}
+
+.plan-trip-heading > span {
+  color: #ef7d32;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.plan-trip-heading h2 {
+  color: #092e44;
+
+  font-size: clamp(45px, 5vw, 65px);
+
+  line-height: 1;
+
+  letter-spacing: -2px;
+
+  font-weight: 400;
+
+  margin: 20px 0;
+}
+
+.plan-trip-heading h2 strong {
+  color: #ef7d32;
+
+  font-weight: 700;
+}
+
+.plan-trip-heading p {
+  max-width: 390px;
+
+  color: #74848b;
+
+  font-size: 13px;
+
+  line-height: 1.9;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.plan-trip-form {
+  padding: 50px;
+
+  background: #ffffff;
+
+  border: 1px solid #e0e8eb;
+
+  box-shadow:
+    0 20px 60px rgba(9, 46, 68, 0.07);
+}
+
+.plan-trip-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 28px;
+}
+
+.plan-trip-field {
+  margin-bottom: 30px;
+}
+
+.plan-trip-field label {
+  display: block;
+
+  color: #092e44;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+
+  margin-bottom: 10px;
+}
+
+.plan-trip-field input,
+.plan-trip-field select,
+.plan-trip-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 0;
+
+  background: transparent;
+
+  border: none;
+
+  border-bottom: 1px solid #cdd9dd;
+
+  outline: none;
+
+  color: #092e44;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  transition: all 0.3s ease;
+}
+
+.plan-trip-field input:focus,
+.plan-trip-field select:focus,
+.plan-trip-field textarea:focus {
+  border-bottom-color: #ef7d32;
+}
+
+.plan-trip-field input::placeholder,
+.plan-trip-field textarea::placeholder {
+  color: #a4b0b5;
+}
+
+.plan-trip-field select {
+  cursor: pointer;
+
+  appearance: auto;
+}
+
+.plan-trip-field textarea {
+  resize: vertical;
+
+  min-height: 120px;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.plan-trip-submit {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 18px 24px;
+
+  border: none;
+
+  background: #092e44;
+
+  color: #ffffff;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.plan-trip-submit span {
+  color: #ff9d5c;
+
+  font-size: 19px;
+
+  transition: transform 0.3s ease;
+}
+
+.plan-trip-submit:hover {
+  background: #ef7d32;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 30px rgba(239, 125, 50, 0.2);
+}
+
+.plan-trip-submit:hover span {
+  transform: translateX(6px);
+}
+
+/* =========================
+   DECORATIVE SECTION
+========================= */
+
+.plan-trip-section::after {
+  content: "";
+
+  display: block;
+
+  width: 80px;
+  height: 2px;
+
+  margin: 80px auto 0;
+
+  background: #ef7d32;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+  .plan-trip-container {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+  .plan-trip-heading {
+    position: static;
+  }
+
+  .plan-trip-heading p {
+    max-width: 600px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .plan-trip-hero {
+    min-height: 70vh;
+  }
+
+  .plan-trip-content h1 {
+    font-size: 52px;
+
+    letter-spacing: -2px;
+  }
+
+  .plan-trip-section {
+    padding: 70px 0;
+  }
+
+  .plan-trip-container {
+    width: 90%;
+  }
+
+  .plan-trip-form {
+    padding: 30px 22px;
+  }
+
+  .plan-trip-row {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+  .plan-trip-field {
+    margin-bottom: 25px;
+  }
+
+  .plan-trip-heading h2 {
+    font-size: 45px;
+  }
+
+  .plan-trip-submit {
+    padding: 16px 20px;
+  }
+
+}
